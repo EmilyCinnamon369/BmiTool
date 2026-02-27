@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BmiTool.Pages.RecommendationsPage"
+             Title="Health Recommendations">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label Text="Health Recommendations"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold"/>
+
+            <Frame BorderColor="#512BD4"
+                   CornerRadius="10"
+                   Padding="20"
+                   BackgroundColor="#F0F0F0"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label x:Name="bmiSummaryLabel"
+                           Text=""
+                           FontSize="18"
+                           HorizontalOptions="Center"
+                           FontAttributes="Bold"/>
+
+                    <Label x:Name="categorySummaryLabel"
+                           Text=""
+                           FontSize="18"
+                           HorizontalOptions="Center"
+                           TextColor="#512BD4"/>
+
+                    <BoxView HeightRequest="2"
+                             Color="#512BD4"
+                             Margin="10,0"/>
+
+                    <Label Text="Recommendations:"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+
+                    <Label x:Name="recommendationLabel"
+                           Text=""
+                           FontSize="16"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"/>
+
+                    <BoxView HeightRequest="1"
+                             Color="#CCCCCC"
+                             Margin="10,0"/>
+
+                    <Label Text="General Health Tips:"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="• Stay hydrated by drinking plenty of water"
+                               FontSize="14"/>
+                        <Label Text="• Aim for 7-9 hours of sleep per night"
+                               FontSize="14"/>
+                        <Label Text="• Include physical activity in your daily routine"
+                               FontSize="14"/>
+                        <Label Text="• Eat a balanced diet with fruits and vegetables"
+                               FontSize="14"/>
+                        <Label Text="• Consult healthcare professionals for personalized advice"
+                               FontSize="14"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <HorizontalStackLayout Spacing="20"
+                                   HorizontalOptions="Center">
+                <Button Text="View BMI Result" 
+                        Clicked="OnViewResultClicked"
+                        BackgroundColor="#512BD4"
+                        TextColor="White"
+                        WidthRequest="150"
+                        CornerRadius="10"/>
+
+                <Button Text="Start Over" 
+                        Clicked="OnStartOverClicked"
+                        BackgroundColor="#808080"
+                        TextColor="White"
+                        WidthRequest="150"
+                        CornerRadius="10"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

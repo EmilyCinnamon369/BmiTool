@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BmiTool.Pages.InputPage"
+             Title="BMI Input">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label Text="Enter Your Information"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold"/>
+
+            <HorizontalStackLayout>
+                <ImageButton Source="male.webp"
+                             Clicked="OnMaleClicked"
+                             WidthRequest="80"
+                             HeightRequest="80"
+                             HorizontalOptions="Center" />
+
+                <ImageButton Source="female.webp"
+                             Clicked="OnFemaleClicked"
+                             WidthRequest="80"
+                             HeightRequest="80"
+                             HorizontalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <Label x:Name="genderLabel"
+                   Text="Gender: Not Selected"
+                   FontSize="18"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Weight (lbs): " 
+                   FontSize="16"
+                   FontAttributes="Bold"/>
+            <Slider x:Name="WSlider" 
+                    Minimum="0" 
+                    Maximum="300" 
+                    Value="90"
+                    MinimumTrackColor="#512BD4"
+                    MaximumTrackColor="#CCCCCC"
+                    ThumbColor="#512BD4"/>
+            <Label x:Name="weightValueLabel"
+                   Text="90 lbs"
+                   HorizontalOptions="Center"
+                   FontSize="16"/>
+
+            <Label Text="Height (in.): " 
+                   FontSize="16"
+                   FontAttributes="Bold"/>
+            <Slider x:Name="HSlider" 
+                    Minimum="0" 
+                    Maximum="100" 
+                    Value="50"
+                    MinimumTrackColor="#512BD4"
+                    MaximumTrackColor="#CCCCCC"
+                    ThumbColor="#512BD4"/>
+            <Label x:Name="heightValueLabel"
+                   Text="50 in."
+                   HorizontalOptions="Center"
+                   FontSize="16"/>
+
+            <Button Text="Calculate BMI" 
+                    Clicked="OnCalculateClicked"
+                    HorizontalOptions="Center"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    WidthRequest="200"
+                    CornerRadius="10"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
